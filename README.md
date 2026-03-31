@@ -154,15 +154,6 @@ python -m streamlit run app.py
 
 ---
 
-## 🔮 Future Improvements
-
-- Use embeddings / BERT for semantic skill extraction
-- Replace LSTM with Transformer-based model
-- Add evaluation metrics (BLEU, ROUGE)
-- Expand dataset for better generalization
-
----
-
 ## 👨‍💻 Authors
 
 - Varun Mohan
