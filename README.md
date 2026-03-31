@@ -166,7 +166,9 @@ python -m streamlit run app.py
 ## 👨‍💻 Authors
 
 - Varun Mohan
-- Team Members
+- Mukeshwar Bharanikumar
+- Balagopal
+- Sharath Chandran
 
 ---
 
